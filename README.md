@@ -1,2 +1,3 @@
-# solink-releases
-Solink Android international edition downloads. Binary releases only; no application source code.
+# Solink
+
+[Downloads](https://github.com/LytsingStudio/solink-releases/releases/latest)
